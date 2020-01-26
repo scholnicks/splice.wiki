@@ -94,11 +94,7 @@ Crucify/Silent All These Years/Happy Phantom/Girl/Whole Lotta Love->Thank You/Le
 
 There is not a side break within the Zeppelin setlist, so the Amos set is displayed in a column by itself.  
 
-Same label in jewel case form: [Jewel Case Back](images/filler1-back.jpg), [Jewel Case Front](images/filler1-front.jpg)  
-
 </div>
-
-<div class="col-md-4">![](images/filler1-dat.jpg)</div>
 
 </div>
 
@@ -120,13 +116,8 @@ _
 {Train}/Intro/It's About You/I Am/She's on Fire/Light My Fire/Meet Virginia/Drops of Jupiter/Eggplant/Free  
 
 Vertical Horizon and Train both performed in Chicago on 12/2/2000\. This label is for both bands together on a single DAT tape (or disc).  
-Filler title option was turned off, so splice would not print Train's information at the top of the second column. The exact command line was `splice -d -w9999 -ofillerTitle=0`.  
-
-Same label in jewel case form: [Jewel Case Back](images/two-bands-back.jpg), [Jewel Case Front](images/two-bands-front.jpg)  
-
+Filler title option was turned off, so splice would not print Train's information at the top of the second column. The exact command line was `splice -d -w9999 -ofillerTitle=0`.
 </div>
-
-<div class="col-md-4">![](images/filler-two-bands.jpg)</div>
 
 </div>
 
