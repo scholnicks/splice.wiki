@@ -15,4 +15,4 @@ If splice is configured to generate PDF output, it will automatically open the r
 in the PDF viewer, normally
 <a href="http://www.adobe.com/prodindex/acrobat/readstep2.html">Acrobat Reader</a>.
 
-splice is freeware released under the [MIT License](https://github.com/scholnicks/splice/blob/master/license.txt).
+splice is freeware released under the [MIT License](https://github.com/scholnicks/splice/blob/main/LICENSE).
